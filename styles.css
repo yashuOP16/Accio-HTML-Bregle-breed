@@ -1,0 +1,66 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    /* font-family: Arial, Helvetica, sans-serif; */
+    /* margin: 40px; */
+    padding: 12px;
+    background-color: #ffffff;
+    color: #000;
+}
+
+/* .top-section{
+    margin-bottom: 40px;
+} */
+
+.top-section {
+    padding: 12px;
+    border: 1px solid;
+    margin-bottom: 20px;
+}
+
+.top-section h1 {
+    margin-bottom: 22px;
+    text-decoration: underline;
+}
+
+.top-section p {
+    margin-bottom: 22px;
+}
+
+.top-section a {
+    color: blue;
+    text-decoration: underline;
+}
+
+.image-section {
+    margin-bottom: 20px;
+}
+
+.image-section img {
+    width: 300px;
+    height: 200px;
+}
+
+.image-section h1 {
+    margin-bottom: 22px;
+    text-decoration: underline;
+}
+
+.image-section a {
+    color: blue;
+    text-decoration: underline;
+}
+
+.trivia-section h1 {
+    margin-bottom: 22px;
+    text-decoration: underline;
+}
+
+.trivia-section ol {
+    margin-left: 20px;
+}
+
